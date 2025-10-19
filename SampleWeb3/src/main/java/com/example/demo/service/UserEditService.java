@@ -1,0 +1,27 @@
+package com.example.demo.service;
+
+import java.util.Optional;
+
+import com.example.demo.dto.UserEditResult;
+import com.example.demo.dto.UserUpdateInfo;
+import com.example.demo.entity.UserInfo;
+
+public interface UserEditService  {
+
+	/**
+	 * ユーザーIDを使ってユーザー情報テーブルを検索し、検索結果を返却
+	 * 
+	 * @param userId ユーザーID
+	 * @return 該当のユーザー情報テーブル登録情報
+	 */
+	public Optional<UserInfo>searchUserInfo(String userId);
+	
+	/**
+	 * ユーザー情報テーブルを更新
+	 * 
+	 * @param userUpdateInfo ユーザー更新情報
+	 * @return 更新結果
+	 */
+	public UserEditResult updateUserInfo(UserUpdateInfo userUpdateInfo);
+
+}

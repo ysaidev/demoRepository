@@ -1,0 +1,4 @@
+@charset "UTF-8";
+.table-active{
+	background-color: rgb(252, 67, 60) ; /*選択行の背景色を設定*/
+}
